@@ -1,0 +1,1 @@
+# Workshop on AI & Automation for Everyone
